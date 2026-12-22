@@ -1,0 +1,68 @@
+Stella Suite Legacy 0.2 fuer Windows 95, 98 und Me
+
+Nach der Installation - Im Explorer liegen alle zwoelf Programme in
+C:\STELLA02. Mit einem Doppelklick auf STELLA.EXE oeffnest du das Menue.
+Der Installer legt keine Verknuepfung an.
+
+Installation mit DOS-Befehlen
+
+Entpacke Stella-Win32.zip. Starte Windows normal. Oeffne ueber Start >
+Ausfuehren mit COMMAND die MS-DOS-Eingabeaufforderung. Bestaetige jede
+Zeile mit der Eingabetaste. Waehle einen der beiden Wege.
+
+Mit virtueller Diskette
+
+Waehle in VMware bei ausgeschalteter VM unter VM > Settings > Floppy die
+Option Use floppy image file. Falls das Laufwerk fehlt, fuege es ueber Add
+> Floppy Drive hinzu. Waehle STELLA.IMG aus dem entpackten Ordner.
+Verbinde die Diskette erst nach dem Windows-Start ueber VM > Removable
+Devices > Floppy > Connect.
+
+A:
+CD \
+DIR INSTALL.BAT
+INSTALL.BAT
+
+Ohne Diskette
+
+Kopiere den entpackten Inhalt in der VM nach C:\STSETUP. Die Datei
+INSTALL.BAT und die EXE-Dateien muessen direkt darin liegen. Verwende dann
+diese Befehle.
+
+C:
+CD \STSETUP
+DIR INSTALL.BAT
+INSTALL.BAT
+
+Zeigt DIR die Datei nicht an, pruefe den Laufwerksbuchstaben und den
+Ordner. Bei einem bereits vorhandenen Zielordner bricht das Setup ab.
+Pruefe zuerst, ob sich die vorhandene Version starten laesst.
+
+Suite starten
+
+Nach der Erfolgsmeldung eine Taste druecken. Zurueck in der
+Eingabeaufforderung kannst du alle Programme auflisten und das Menue
+oeffnen.
+
+C:
+CD \STELLA02
+DIR *.EXE
+STELLA.EXE
+
+Du kannst im selben Ordner auch direkt CPUZ.EXE oder GPUZ.EXE eingeben.
+Die EXE-Dateien benoetigen laufendes Windows.
+
+Alle zwoelf Einzelprogramme
+
+CPUZ.EXE - CPU-Z
+GPUZ.EXE - GPU-Z
+DISKZ.EXE - Disk-Z
+BENCH.EXE - Benchmark
+DISKB.EXE - Laufwerksbenchmark
+MEMTEST.EXE - Speichertest
+MONITOR.EXE - Systemmonitor
+PROCESS.EXE - Prozesse
+GPUTUNE.EXE - GPU-Tuner
+POWER.EXE - Leistung
+ECC.EXE - ECC-Monitor
+RAID.EXE - RAID
