@@ -1,127 +1,66 @@
-STELLA SUITE LEGACY 0.2 | Windows 95, 98, Me und NT 3.1
-==============================================================
-Diese Anleitung zuerst auf dem Hauptrechner lesen. Der Hauptrechner
-ist der PC, auf dem VMware laeuft. Der Gast ist das alte System im
-VM-Fenster. Alle unten gezeigten Befehle gehoeren in den Gast.
+STELLA SUITE   /   Legacy 0.3   /   Windows 95
+====================================================
+Die Diskette installiert einen Launcher mit 12 Werkzeugen.
+Voraussetzung ist ein PC mit CPUID und beschreibbarem Laufwerk C:.
+Die DOS- und Windows-Ausgaben nutzen denselben Zielordner.
+Benutze nur das passende Abbild pro System.
 
-1. Diskette vorbereiten
------------------------
-Das ZIP ist ein gepackter Ordner. Rechtsklick darauf, Alle extrahieren
-oder Hier entpacken waehlen. Den neuen Ordner oeffnen. Er enthaelt
-README.txt und STELLA.IMG. Alle Programme stecken in STELLA.IMG.
-Die IMG-Datei stellt eine ganze 1,44-MB-Diskette dar. Sie ist keine
-Startdiskette. Du brauchst ein bereits installiertes Betriebssystem.
+1. Diskette einlegen
+Entpacke die ZIP-Datei auf deinem Hauptrechner in einen eigenen Ordner.
+README.txt ist diese Anleitung. STELLA.IMG ist eine virtuelle Diskette.
+Starte dein installiertes Windows 95 zuerst ohne Diskette.
+In VMware Workstation unter VM > Settings > Hardware > Floppy
+"Use floppy image file" waehlen, STELLA.IMG aus diesem Ordner
+auswaehlen, "Connected" ankreuzen und mit OK bestaetigen.
+Fehlt Floppy? VM herunterfahren, in Settings mit Add > Floppy
+das Diskettenlaufwerk hinzufuegen, dann wie oben vorgehen.
+Mit Strg + Alt kommst du aus dem Fenster zurueck.
 
-In VMware Workstation den Gast herunterfahren. In den Einstellungen
-der VM unter Hardware das Diskettenlaufwerk (Floppy) auswaehlen.
-Falls es fehlt, ueber Add / Hinzufuegen ein Floppy-Laufwerk anlegen.
-Use floppy image file waehlen. Mit Browse die entpackte STELLA.IMG
-oeffnen. Connect at power on ankreuzen, mit OK speichern.
-Von der Festplatte starten. Falls der PC von der Diskette starten
-will, die Diskette trennen und erst nach dem Start unter VM >
-Removable Devices > Floppy > Connect verbinden.
+2. Zur Eingabe wechseln
+Speichere deine Arbeit. Klicke in Windows auf Start > Beenden,
+waehle "Im MS-DOS-Modus neu starten" und klicke OK.
+Warte auf die Textzeile mit dem Zeichen > am Ende.
+Dieser Weg funktionierte auch, als Windows das Diskettenlaufwerk
+im Arbeitsplatz als nicht bereit gemeldet hat.
 
-Bei echter Hardware eine leere 1,44-MB-Diskette mit einem Programm
-zum Schreiben von Diskettenabbildern beschreiben. Das ueberschreibt
-die Diskette komplett. Ziel vorher pruefen! Einfaches Kopieren der
-IMG-Datei auf eine Diskette reicht nicht.
-
-2. Befehlsfenster im Gast oeffnen
----------------------------------
-Windows normal starten. In Windows 95, 98 oder Me links unten
-Start > Ausfuehren waehlen, COMMAND eingeben und OK klicken.
-In NT 3.1 im Programm-Manager Datei > Ausfuehren waehlen,
-CMD eingeben und mit der Eingabetaste bestaetigen.
-Bleibe in Windows. Reines DOS kann keine Win32-Programme starten.
-
-3. Einmal installieren
-----------------------
-Klicke ins VM-Fenster. Der blinkende Strich zeigt, wo du tippst.
-Texte wie C:\> oder A:\> stehen schon da. Tippe sie nicht mit.
-Jede Zeile einzeln tippen und jeweils die Eingabetaste (Enter)
-druecken. Gross- und Kleinschreibung sind hier egal.
-Deutsche PC-Tastatur: Doppelpunkt mit Umschalt + Punkt, der
-umgekehrte Schraegstrich mit AltGr + der Taste rechts neben 0.
-Bei US-Belegung liegt der Doppelpunkt auf Umschalt + Oe.
+3. Installieren
+Klicke ins Fenster. Tippe jede Zeile einzeln und druecke nach
+jeder Zeile die Eingabetaste (Enter). Das > tippst du nie mit.
 
 A:
-CD \
-DIR
+DIR /A
 
-A: wechselt zur Diskette. CD \ geht in deren obersten Ordner.
-DIR zeigt die Dateien. Du musst INSTALL.BAT und STELLA.EXE sehen.
-Steht dort nur STELLA.IMG? Lies Schritt 1 noch einmal.
-Wenn die Dateien stimmen und du auf A: bist, tippe:
+A: wechselt zur Diskette. DIR /A zeigt auch versteckte Dateien.
+Es muss genau eine Datei erscheinen, INSTALL.COM. DOS zeigt den
+Namen manchmal als INSTALL  COM an. Tippe nun und druecke Enter:
 
-INSTALL.BAT
+INSTALL
 
-Das kopiert die Programme nach C:\STELLA02. Warte auf die Meldung
-Start: C:\STELLA02\STELLA.EXE
-Druecke dann eine Taste. Bei einer Fehlermeldung siehe Abschnitt 6.
-Tippe zur Kontrolle:
-
-C:
-DIR C:\STELLA02
-
-Dort muessen STELLA.EXE und die zwoelf Programme unten stehen.
-Die Diskette kann jetzt getrennt werden. Mit Strg + Alt gibst du
-in VMware die Maus frei. Dann unter VM > Removable Devices >
-Floppy > Disconnect auswaehlen. Die IMG-Datei darfst du behalten.
-
-4. Jetzt und bei jedem spaeteren Start
----------------------------------------
-Oeffne bei Bedarf wieder das Fenster aus Schritt 2. Tippe:
-
-C:\STELLA02\STELLA.EXE
-
-Klicke links auf ein Werkzeug oder waehle es mit Pfeil hoch/runter.
-Mit F1 bis F12 kannst du direkt umschalten. Alt+F4 schliesst das
-Fenster. Auch per Doppelklick im Explorer oder Dateimanager:
-Laufwerk C: oeffnen, STELLA02 oeffnen, STELLA.EXE doppelklicken.
-Windows blendet .EXE manchmal aus. Suche dann nach STELLA.
-Zurueck im Befehlsfenster unter Windows schliesst EXIT das Fenster.
-Unter reinem DOS bleibst du nach dem Beenden in der Eingabezeile.
-
-5. Programme in C:\STELLA02
----------------------------
- 1  CPUZ.EXE       Prozessor
- 2  GPUZ.EXE       Grafik
- 3  DISKZ.EXE      Laufwerk
- 4  MONITOR.EXE    Systemwerte
- 5  PROCESS.EXE    Prozesse
- 6  POWER.EXE      Leistung
- 7  BENCH.EXE      Benchmark
- 8  MEMTEST.EXE    Speichertest
- 9  DISKB.EXE      Laufwerkstest
-10  ECC.EXE        ECC-Anzeige
-11  GPUTUNE.EXE    GPU Tuner
-12  RAID.EXE       RAID-Info
-
-Einzelstart zum Beispiel: C:\STELLA02\CPUZ.EXE
-Legacy zeigt nur Werte, die das alte System bereitstellt. Eine VM
-sieht virtuelle Hardware. Keine echte GPU-Steuerung oder RAID-Aenderung.
-
-6. Wenn etwas schiefgeht
-------------------------
-* Laufwerk ungueltig / nicht bereit: Diskettenlaufwerk und Verbindung
-  pruefen. Bei Abbrechen, Wiederholen, Fehler die Taste fuer Abbrechen
-  waehlen. Ist das Laufwerk B:, benutze B: statt A: in Schritt 3.
-* Befehl oder Datei fehlt: Mit DIR nachsehen. Zur Installation auf
-  das Diskettenlaufwerk wechseln, dann CD \ und INSTALL.BAT eingeben.
-* Ordner existiert: Das Setup ueberschreibt ihn nicht. Versuche
-  zuerst Schritt 4. Fuer eine neue Installation sichere den alten
-  Ordner. Wenn C:\STELALT noch NICHT existiert, kannst du den
-  bisherigen Ordner nach dem Schliessen aller Stella-Programme so
-  umbenennen und behalten:
+Zum Installieren erneut Enter druecken. Andere Tasten brechen ab.
+Warte auf "Installation abgeschlossen". Druecke die Leertaste.
+In VMware unter VM > Removable Devices > Floppy > Disconnect
+die Diskette auswerfen. Die IMG-Datei bleibt erhalten.
+Klicke wieder ins Fenster. Wechsle zur Festplatte mit:
 
 C:
-CD \
-REN STELLA02 STELALT
 
-  Bei einem Fehler nichts loeschen. Sonst ab Schritt 3 wiederholen.
-* Installation unvollstaendig: Platz und Schreibrechte auf C: sowie
-  die Diskette pruefen. Auch ein halbfertiger Ordner blockiert einen
-  neuen Versuch. Gehe wie bei 'Ordner existiert' vor.
-* Falsches Programmformat: Fuer DOS und Windows 3.1 das DOS-Paket
-  mit COM verwenden. Fuer Windows 95/98/Me und NT 3.1 die Win32-
-  Ausgabe mit EXE im laufenden Windows verwenden.
+4. Launcher starten (auch spaeter ohne Diskette)
+Tippe jetzt EXIT und druecke Enter, um zu Windows zurueckzukehren.
+Oeffne Arbeitsplatz, dann Laufwerk C:, dann den Ordner STELLA03.
+Doppelklicke STELLA.EXE (bei ausgeblendeter Endung nur STELLA).
+Oder druecke Windows-Taste + R und gib C:\STELLA03\STELLA.EXE ein.
+Druecke Enter. Alte Desktop-Symbole starten ggf. die alte Version.
+Neben jedem Werkzeug steht Start. Mit Pfeil hoch/runter und Enter
+startest du es per Tastatur. Esc schliesst das Werkzeug und bringt
+dich zum Launcher zurueck. Alt + F4 schliesst den Launcher.
+
+5. Hilfe und Grenzen
+Bei "Nicht bereit" die Verbindung der Diskette und die richtige
+IMG-Datei pruefen. Bei "Befehl nicht gefunden" erneut A: eingeben,
+Enter druecken und mit DIR /A nach INSTALL.COM schauen.
+Wenn C:\STELLA03 existiert, ersetzt das Setup nichts. Pruefe zuerst,
+ob STELLA.EXE darin bereits startet. Sichere vorhandene Daten,
+bevor du den Ordner umbenennst. Pruefe Schreibrechte und Platz auf C:.
+Legacy zeigt nur die vom Gast verfuegbaren Werte. Keine Aenderung von
+GPU-Takt oder RAID. Die Stromwerte sind Schaetzungen. Der Speichertest
+prueft einen kleinen Bereich, keine echten ECC-Fehlerzaehler.
