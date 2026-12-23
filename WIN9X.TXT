@@ -23,6 +23,11 @@ Warte auf die Textzeile mit dem Zeichen > am Ende.
 Dieser Weg funktionierte auch, als Windows das Diskettenlaufwerk
 im Arbeitsplatz als nicht bereit gemeldet hat.
 
+Alternativ kannst du beim Start von Windows 95 ohne Diskette
+bei "Windows 95 wird gestartet" F8 druecken. Waehle mit den
+Pfeiltasten "Nur Eingabeaufforderung" und druecke Enter.
+Verbinde dann die Diskette wie in Schritt 1.
+
 3. Installieren
 Klicke ins Fenster. Tippe jede Zeile einzeln und druecke nach
 jeder Zeile die Eingabetaste (Enter). Das > tippst du nie mit.
@@ -37,15 +42,23 @@ Namen manchmal als INSTALL  COM an. Tippe nun und druecke Enter:
 INSTALL
 
 Zum Installieren erneut Enter druecken. Andere Tasten brechen ab.
-Warte auf "Installation abgeschlossen". Druecke die Leertaste.
-In VMware unter VM > Removable Devices > Floppy > Disconnect
-die Diskette auswerfen. Die IMG-Datei bleibt erhalten.
-Klicke wieder ins Fenster. Wechsle zur Festplatte mit:
+Warte auf "Installation abgeschlossen". Lass die Diskette auch
+bei der Aufforderung zum Entfernen noch eingelegt. Druecke die
+Leertaste. Wenn du wieder das Zeichen > siehst, tippe diese Zeile
+und druecke Enter, um zur Festplatte zu wechseln:
 
 C:
 
+Warte, bis die Zeile mit C: beginnt. Erst jetzt in VMware unter
+VM > Removable Devices > Floppy > Disconnect die Diskette auswerfen.
+Die IMG-Datei bleibt erhalten. Klicke wieder ins Fenster.
+Falls "Not ready reading drive A" erscheint, verbinde dieselbe
+Diskette erneut. Druecke R fuer Retry (Wiederholen) bei dieser
+englischen Meldung und wechsle wie oben beschrieben zu C:.
+
 4. Launcher starten (auch spaeter ohne Diskette)
-Tippe jetzt EXIT und druecke Enter, um zu Windows zurueckzukehren.
+Aus Windows gestartet? Tippe EXIT und druecke Enter.
+Ueber F8 gestartet? Tippe WIN und druecke Enter.
 Oeffne Arbeitsplatz, dann Laufwerk C:, dann den Ordner STELLA03.
 Doppelklicke STELLA.EXE (bei ausgeblendeter Endung nur STELLA).
 Oder druecke Windows-Taste + R und gib C:\STELLA03\STELLA.EXE ein.

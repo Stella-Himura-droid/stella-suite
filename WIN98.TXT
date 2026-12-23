@@ -36,12 +36,19 @@ INSTALL
 
 A: wechselt zur Diskette. INSTALL startet das Setup.
 Zum Installieren erneut Enter druecken. Andere Tasten brechen ab.
-Warte auf "Installation abgeschlossen". Druecke die Leertaste.
-In VMware unter VM > Removable Devices > Floppy > Disconnect
-die Diskette auswerfen. Die IMG-Datei bleibt erhalten.
-Klicke wieder ins Fenster. Wechsle zur Festplatte mit:
+Warte auf "Installation abgeschlossen". Lass die Diskette auch
+bei der Aufforderung zum Entfernen noch eingelegt. Druecke die
+Leertaste. Wenn du wieder das Zeichen > siehst, tippe diese Zeile
+und druecke Enter, um zur Festplatte zu wechseln:
 
 C:
+
+Warte, bis die Zeile mit C: beginnt. Erst jetzt in VMware unter
+VM > Removable Devices > Floppy > Disconnect die Diskette auswerfen.
+Die IMG-Datei bleibt erhalten. Klicke wieder ins Fenster.
+Falls "Not ready reading drive A" erscheint, verbinde dieselbe
+Diskette erneut. Druecke R fuer Retry (Wiederholen) bei dieser
+englischen Meldung und wechsle wie oben beschrieben zu C:.
 
 4. Launcher starten (auch spaeter ohne Diskette)
 Tippe EXIT und druecke Enter. Das schwarze Fenster schliesst sich.
