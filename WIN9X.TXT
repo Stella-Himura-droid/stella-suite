@@ -8,7 +8,7 @@ Installation mit DOS-Befehlen
 
 Entpacke Stella-Win32.zip. Starte Windows normal. Oeffne ueber Start >
 Ausfuehren mit COMMAND die MS-DOS-Eingabeaufforderung. Bestaetige jede
-Zeile mit der Eingabetaste. Waehle einen der beiden Wege.
+Zeile mit der Eingabetaste. Alle Programme liegen in STELLA.IMG.
 
 Mit virtueller Diskette
 
@@ -20,17 +20,6 @@ Devices > Floppy > Connect.
 
 A:
 CD \
-DIR INSTALL.BAT
-INSTALL.BAT
-
-Ohne Diskette
-
-Kopiere den entpackten Inhalt in der VM nach C:\STSETUP. Die Datei
-INSTALL.BAT und die EXE-Dateien muessen direkt darin liegen. Verwende dann
-diese Befehle.
-
-C:
-CD \STSETUP
 DIR INSTALL.BAT
 INSTALL.BAT
 
