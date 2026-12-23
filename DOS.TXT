@@ -1,0 +1,133 @@
+STELLA SUITE LEGACY 0.2 | MS-DOS und Windows 3.1
+==============================================================
+Diese Anleitung zuerst auf dem Hauptrechner lesen. Der Hauptrechner
+ist der PC, auf dem VMware laeuft. Der Gast ist das alte System im
+VM-Fenster. Alle unten gezeigten Befehle gehoeren in den Gast.
+
+1. Diskette vorbereiten
+-----------------------
+Das ZIP ist ein gepackter Ordner. Rechtsklick darauf, Alle extrahieren
+oder Hier entpacken waehlen. Den neuen Ordner oeffnen. Er enthaelt
+README.txt und STELLA.IMG. Alle Programme stecken in STELLA.IMG.
+Die IMG-Datei stellt eine ganze 1,44-MB-Diskette dar. Sie ist keine
+Startdiskette. Du brauchst ein bereits installiertes Betriebssystem.
+
+In VMware Workstation den Gast herunterfahren. In den Einstellungen
+der VM unter Hardware das Diskettenlaufwerk (Floppy) auswaehlen.
+Falls es fehlt, ueber Add / Hinzufuegen ein Floppy-Laufwerk anlegen.
+Use floppy image file waehlen. Mit Browse die entpackte STELLA.IMG
+oeffnen. Connect at power on ankreuzen, mit OK speichern.
+Von der Festplatte starten. Falls der PC von der Diskette starten
+will, die Diskette trennen und erst nach dem Start unter VM >
+Removable Devices > Floppy > Connect verbinden.
+
+Bei echter Hardware eine leere 1,44-MB-Diskette mit einem Programm
+zum Schreiben von Diskettenabbildern beschreiben. Das ueberschreibt
+die Diskette komplett. Ziel vorher pruefen! Einfaches Kopieren der
+IMG-Datei auf eine Diskette reicht nicht.
+
+2. Befehlsfenster im Gast oeffnen
+---------------------------------
+MS-DOS starten. Wenn C:\> erscheint, bist du schon richtig.
+In Windows 3.1 im Programm-Manager die Hauptgruppe und dann
+MS-DOS-Eingabeaufforderung doppelt anklicken. Alternativ ueber
+Datei > Ausfuehren COMMAND eingeben und OK anklicken.
+Die CPU muss CPUID beherrschen. OS/2 braucht eine DOS-Sitzung.
+In OS/2 kommst du ueber System > Command Prompts zu einem DOS-
+Fenster. Falls A: den Fehler SYS0038 meldet, waehle die Option,
+den Fehler ans Programm zurueckzugeben. Der Test lief mit den
+Dateien aus der IMG auf einem zweiten FAT-Laufwerk D:. Oeffne dazu
+die IMG auf dem Hauptrechner mit einem Archivprogramm. Kopiere alle
+enthaltenen Dateien auf ein fuer den Gast lesbares FAT-Laufwerk.
+In Schritt 3 dann D: statt A: benutzen, sofern D: dieses Laufwerk ist.
+INSTALL.BAT und STELLA.COM liefen so unter OS/2 2.11 im DOS-Fenster.
+
+3. Einmal installieren
+----------------------
+Klicke ins VM-Fenster. Der blinkende Strich zeigt, wo du tippst.
+Texte wie C:\> oder A:\> stehen schon da. Tippe sie nicht mit.
+Jede Zeile einzeln tippen und jeweils die Eingabetaste (Enter)
+druecken. Gross- und Kleinschreibung sind hier egal.
+Deutsche PC-Tastatur: Doppelpunkt mit Umschalt + Punkt, der
+umgekehrte Schraegstrich mit AltGr + der Taste rechts neben 0.
+Bei US-Belegung liegt der Doppelpunkt auf Umschalt + Oe.
+
+A:
+CD \
+DIR
+
+A: wechselt zur Diskette. CD \ geht in deren obersten Ordner.
+DIR zeigt die Dateien. Du musst INSTALL.BAT und STELLA.COM sehen.
+Steht dort nur STELLA.IMG? Lies Schritt 1 noch einmal.
+Wenn die Dateien stimmen und du auf A: bist, tippe:
+
+INSTALL.BAT
+
+Das kopiert die Programme nach C:\STELLA02. Warte auf die Meldung
+Start: C:\STELLA02\STELLA.COM
+Druecke dann eine Taste. Bei einer Fehlermeldung siehe Abschnitt 6.
+Tippe zur Kontrolle:
+
+C:
+DIR C:\STELLA02
+
+Dort muessen STELLA.COM und die zwoelf Programme unten stehen.
+Die Diskette kann jetzt getrennt werden. Mit Strg + Alt gibst du
+in VMware die Maus frei. Dann unter VM > Removable Devices >
+Floppy > Disconnect auswaehlen. Die IMG-Datei darfst du behalten.
+
+4. Jetzt und bei jedem spaeteren Start
+---------------------------------------
+Oeffne bei Bedarf wieder das Fenster aus Schritt 2. Tippe:
+
+C:\STELLA02\STELLA.COM
+
+Druecke im Menue eine Taste von 1 bis 9. Fuer 10, 11 und 12
+benutze A, B und C. T zeigt die Uebersicht, Q beendet Stella.
+Im Menue brauchst du nach der Auswahl keine Eingabetaste.
+Zurueck im Befehlsfenster unter Windows schliesst EXIT das Fenster.
+Unter reinem DOS bleibst du nach dem Beenden in der Eingabezeile.
+
+5. Programme in C:\STELLA02
+---------------------------
+ 1  CPUZ.COM       Prozessor
+ 2  GPUZ.COM       Grafik
+ 3  DISKZ.COM      Laufwerk
+ 4  MONITOR.COM    Systemwerte
+ 5  PROCESS.COM    Prozesse
+ 6  POWER.COM      Leistung
+ 7  BENCH.COM      Benchmark
+ 8  MEMTEST.COM    Speichertest
+ 9  DISKB.COM      Laufwerkstest
+10  ECC.COM        ECC-Anzeige
+11  GPUTUNE.COM    GPU Tuner
+12  RAID.COM       RAID-Info
+
+Einzelstart zum Beispiel: C:\STELLA02\CPUZ.COM
+Legacy zeigt nur Werte, die das alte System bereitstellt. Eine VM
+sieht virtuelle Hardware. Keine echte GPU-Steuerung oder RAID-Aenderung.
+
+6. Wenn etwas schiefgeht
+------------------------
+* Laufwerk ungueltig / nicht bereit: Diskettenlaufwerk und Verbindung
+  pruefen. Bei Abbrechen, Wiederholen, Fehler die Taste fuer Abbrechen
+  waehlen. Ist das Laufwerk B:, benutze B: statt A: in Schritt 3.
+* Befehl oder Datei fehlt: Mit DIR nachsehen. Zur Installation auf
+  das Diskettenlaufwerk wechseln, dann CD \ und INSTALL.BAT eingeben.
+* Ordner existiert: Das Setup ueberschreibt ihn nicht. Versuche
+  zuerst Schritt 4. Fuer eine neue Installation sichere den alten
+  Ordner. Wenn C:\STELALT noch NICHT existiert, kannst du den
+  bisherigen Ordner nach dem Schliessen aller Stella-Programme so
+  umbenennen und behalten:
+
+C:
+CD \
+REN STELLA02 STELALT
+
+  Bei einem Fehler nichts loeschen. Sonst ab Schritt 3 wiederholen.
+* Installation unvollstaendig: Platz und Schreibrechte auf C: sowie
+  die Diskette pruefen. Auch ein halbfertiger Ordner blockiert einen
+  neuen Versuch. Gehe wie bei 'Ordner existiert' vor.
+* Falsches Programmformat: Fuer DOS und Windows 3.1 das DOS-Paket
+  mit COM verwenden. Fuer Windows 95/98/Me und NT 3.1 die Win32-
+  Ausgabe mit EXE im laufenden Windows verwenden.
