@@ -15,3 +15,5 @@ c73aa8e1a4d752af159169e78414222732bb60951c637b8dec56abc767520df4  Stella-aLinux-
 33abf5b9e38ae1a6bc2273d9bf1fe86f22d6d5d6dc8341aedfe68b8ce50a7c1c  Stella-Linux-x64-r6.tar.gz
 9bf8abade234c635c4c94e3eab102590c2a24d17bddbca7eafa74fb6dfe67ff0  Stella-Haiku-r6.tar.gz
 448371c2329679c1c6cbe370c2942d498558dce1aa4a4195f6683ab83eb24002  Stella-NetBSD-r6.tar.gz
+49c9841b526ffcfbff873a5d5fb8b8ecfb875af2043c0d0682897ce15ed59145  Stella-Win98-r8.zip
+9729ed388826602de8fa2135a5593808b30edeb9c81b572d8d37eb7427604fa3  Stella-WinME-r8.zip
